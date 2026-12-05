@@ -3,17 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Branding Page</title>
+    <meta name="description" content="George Kantasis, AWS Data Engineer in Thessaloniki, Greece. Selected work in AWS data platforms, policy analytics, and technical mentoring.">
+    <title>George Kantasis · AWS Data Engineer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <nav>
+        <nav aria-label="Main navigation">
             <div class="container">
-                <a href="#" class="logo">MyBrand</a>
+                <a href="#hero">George Kantasis</a>
                 <ul>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#projects">Work</a></li>
+                    <li><a href="#experience">Experience</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
@@ -22,44 +23,64 @@
 
     <main class="container">
         <section id="hero">
-            <h1>Hello, I'm [Your Name]</h1>
-            <p>A passionate developer and creator focused on building impactful digital experiences.</p>
-        </section>
-
-        <section id="about">
-            <h2>About Me</h2>
-            <p>I am a software engineer with a focus on [Technology/Field]. I enjoy solving complex problems and learning new things every day.</p>
+            <h1>George Kantasis</h1>
+            <p class="role">AWS Data Engineer · Thessaloniki, Greece</p>
+            <p>I build and operate AWS data platforms, turn stakeholder requirements into reliable pipelines, and mentor data professionals.</p>
         </section>
 
         <section id="projects">
-            <h2>Projects</h2>
+            <h2>Selected Work</h2>
             <div class="project-grid">
-                <div class="project-card">
-                    <h3>Project 1</h3>
-                    <p>Description of a cool project I built.</p>
-                    <a href="#">View Project</a>
-                </div>
-                <div class="project-card">
-                    <h3>Project 2</h3>
-                    <p>Another amazing project that solves a real-world problem.</p>
-                    <a href="#">View Project</a>
-                </div>
+                <article class="project-card" aria-labelledby="weare8-title">
+                    <h3 id="weare8-title">Greenfield AWS data platform</h3>
+                    <p class="organization">WeAre8</p>
+                    <p>I designed and built the platform’s end-to-end data pipelines and established company-wide data processing standards. I automated ETL with S3, Redshift, Glue, and Step Functions, and worked with business leaders to deliver analyses and dashboards for strategic decisions.</p>
+                </article>
+                <article class="project-card" aria-labelledby="certh-title">
+                    <h3 id="certh-title">Policy analytics dashboard</h3>
+                    <p class="organization">CERTH/ITI</p>
+                    <p>I led development of a full-stack dashboard that gave executive partners and policymakers a way to explore complex research data. I coordinated integration across software workstreams in an EU-funded consortium of researchers, engineers, and clinical stakeholders.</p>
+                </article>
             </div>
+        </section>
+
+        <section id="experience">
+            <h2>Experience &amp; Mentoring</h2>
+            <div class="experience-list">
+                <article>
+                    <h3>AWS Data Engineer · Sword Group</h3>
+                    <p>I design and maintain enterprise AWS pipelines, optimize ETL for performance and cloud cost, and work with analysts, data scientists, and business stakeholders to put data solutions into production.</p>
+                </article>
+                <article>
+                    <h3>Support Engineer · Veltio</h3>
+                    <p>I managed client relationships and SLA compliance across enterprise production environments, resolved more than 1,500 support tickets, and onboarded new technical colleagues.</p>
+                </article>
+                <article>
+                    <h3>Data Science Instructor · TechPro Academy</h3>
+                    <p>I designed a 28-week bootcamp that progresses from Python fundamentals to advanced machine learning. I teach and mentor aspiring data professionals.</p>
+                </article>
+            </div>
+            <p class="education">MBA candidate · Hellenic Open University</p>
+        </section>
+
+        <section id="research">
+            <h2>Research</h2>
+            <p>As a guest researcher at Lund University Hospital, I worked on quantitative MRI methods. My first-author cloud GPU simulation study reported up to a 13.5× speedup using a 16-node cluster.</p>
+            <p class="publication"><a href="https://doi.org/10.1016/j.jmr.2016.11.007">Read the study in the Journal of Magnetic Resonance</a></p>
         </section>
 
         <section id="contact">
             <h2>Contact</h2>
-            <p>Feel free to reach out to me at <a href="mailto:your.email@example.com">your.email@example.com</a>.</p>
-            <div class="social-links">
-                <a href="#">LinkedIn</a>
-                <a href="#">GitHub</a>
-                <a href="#">Twitter</a>
-            </div>
+            <ul class="social-links">
+                <li><a href="mailto:kantasisg@gmail.com">Email</a></li>
+                <li><a href="https://www.linkedin.com/in/george-kantasis-0b860b82/">LinkedIn</a></li>
+                <li><a href="https://github.com/kantasis">GitHub</a></li>
+            </ul>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 [Your Name]. All rights reserved.</p>
+        <p>George Kantasis</p>
     </footer>
 </body>
 </html>

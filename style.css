@@ -1,7 +1,7 @@
 :root {
     --primary-color: #333;
     --secondary-color: #666;
-    --accent-color: #007bff;
+    --accent-color: #005bbd;
     --bg-color: #f4f4f9;
     --text-color: #222;
 }
@@ -40,17 +40,17 @@ nav {
 nav .container {
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px 24px;
     width: 100%;
     align-items: center;
 }
 
 nav ul {
     display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
     list-style: none;
-}
-
-nav ul li {
-    margin-left: 20px;
 }
 
 nav a {
@@ -65,7 +65,7 @@ nav a {
 }
 
 #hero h1 {
-    font-size: 3rem;
+    font-size: clamp(2rem, 7vw, 3rem);
     margin-bottom: 10px;
 }
 
@@ -81,7 +81,7 @@ h2 {
 
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
     gap: 20px;
 }
 
@@ -92,25 +92,38 @@ h2 {
     box-shadow: 0 2px 10px rgba(0,0,0,0.05);
 }
 
-.project-card h3 {
+.role,
+.organization {
+    color: var(--secondary-color);
+    font-weight: 600;
     margin-bottom: 10px;
 }
 
-.project-card a {
-    display: inline-block;
-    margin-top: 10px;
+.experience-list {
+    display: grid;
+    gap: 18px;
+}
+
+.education,
+.publication {
+    margin-top: 16px;
+}
+
+main a {
     color: var(--accent-color);
-    text-decoration: none;
+    text-underline-offset: 0.18em;
 }
 
 #contact {
     text-align: center;
 }
 
-.social-links a {
-    margin: 0 10px;
-    text-decoration: none;
-    color: var(--accent-color);
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 24px;
+    list-style: none;
 }
 
 footer {
